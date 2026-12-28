@@ -71,7 +71,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);background:var(--mist)}
       <div class="acts">
         <a class="btn fill" href="#research">See my research</a>
         <a class="btn" href="#projects">View projects</a>
-        <a class="btn" href="https://github.com/efat-khalid">GitHub</a>
+        <a class="btn" href="https://efat-khalid.github.io/Portfolio/CV_EFAT_Al_KHALID_RA.pdf">Download CV</a>
       </div>
       <div class="open"><span class="dot"></span><span><b>Open to</b> Master's and PhD positions, research internships, and AI engineer, data scientist or data analyst roles.</span></div>
     </div>
@@ -185,7 +185,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);background:var(--mist)}
 .proj h3{font-size:25px}
 .proj .what{color:var(--leaf);font-size:14.5px;font-weight:500;margin:6px 0 10px}
 .proj p{margin:0 0 14px;color:var(--mute)}
-.proj .stack{margin:0}
+.proj .stack{margin:0}.proj .gh{margin-top:16px;background:var(--bg)}
 @media(max-width:820px){.feat,.more{grid-template-columns:1fr}}
 </style>
 <section id="projects" aria-labelledby="proj-h">
@@ -248,7 +248,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);background:var(--mist)}
   <div class="wrap">
     <h2 id="ed-h">Education</h2>
     <div class="edu">
-      <div class="ed now"><div class="when">In progress, 11th semester</div><h3>BSc in Computer Science and Engineering</h3><p>American International University-Bangladesh (AIUB)</p><div class="score">3.42<small>CGPA out of 4.00</small></div></div>
+      <div class="ed now"><div class="when">In progress, 12th semester</div><h3>BSc in Computer Science and Engineering</h3><p>American International University-Bangladesh (AIUB)</p><div class="score">3.42<small>CGPA out of 4.00</small></div></div>
       <div class="ed"><div class="when">2021</div><h3>Higher Secondary Certificate, Science</h3><p>Rajshahi Government Model School and College</p><div class="score">5.00<small>GPA out of 5.00</small></div></div>
       <div class="ed"><div class="when">2019</div><h3>Secondary School Certificate, Science</h3><p>Govt. Laboratory High School, Rajshahi</p><div class="score">5.00<small>GPA out of 5.00</small></div></div>
     </div>
@@ -282,13 +282,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2 id="ct-h">Let's work on something together</h2>
     <div class="ct">
       <div>
-        <div class="mail"><a href="mailto:efaat625@gmail.com">efaat625@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button></div>
+        <div class="mail"><a href="mailto:efaat625@gmail.com">efaat625@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button><a class="btn fill" href="https://efat-khalid.github.io/Portfolio/CV_EFAT_Al_KHALID_RA.pdf">Download CV</a></div>
         <ul class="rows">
           <li><span>Phone</span><a href="tel:+8801869271889">+880 1869 271889</a></li>
           <li><span>Location</span>Dhaka, Bangladesh</li>
           <li><span>GitHub</span><a href="https://github.com/efat-khalid">github.com/efat-khalid</a></li>
-          <li><span>LinkedIn</span><a id="li" href="https://www.linkedin.com/search/results/all/?keywords=Efat%20Al%20Khalid">Efat Al Khalid</a></li>
-          <li><span>Google Scholar</span><a id="gs" href="https://scholar.google.com/scholar?q=%22Efat+Al+Khalid%22">Efat Al Khalid</a></li>
+          <li><span>LinkedIn</span><a id="li" href="https://www.linkedin.com/in/md-efat-al-khalid-shahadout-621b63177">Efat Al Khalid</a></li>
+          <li><span>Google Scholar</span><a id="gs" href="https://scholar.google.com/citations?user=q2-GwBoAAAAJ&amp;hl=en">Efat Al Khalid</a></li>
         </ul>
       </div>
       <div>
@@ -327,12 +327,12 @@ list.addEventListener('click',e=>{const b=e.target.closest('[data-doi]');if(b)co
 document.getElementById('copy').addEventListener('click',e=>copy(e.currentTarget,'efaat625@gmail.com','Email copied'));
 
 const more=[
- {t:"Zero Hunger",w:"NGO food collection and distribution system",p:"Built solo. Handles donation requests, employee assignments and collection-to-distribution tracking, using a three-tier architecture, repository and factory patterns, DTOs, AutoMapper and token-based authentication.",s:["ASP.NET Core","C#","SQL Server","EF Core"]},
+ {t:"Zero Hunger",w:"NGO food collection and distribution system",g:"https://github.com/efat-khalid/ZeroHunger-NGO-Management",p:"Built solo. Handles donation requests, employee assignments and collection-to-distribution tracking, using a three-tier architecture, repository and factory patterns, DTOs, AutoMapper and token-based authentication.",s:["ASP.NET Core","C#","SQL Server","EF Core"]},
  {t:"MetroSheba",w:"Mobile ticketing for Dhaka Metro Rail",p:"Designed station selection, fare calculation, online ticket purchase and QR e-tickets with digital payments, working in Agile Scrum sprints from user stories to testing.",s:["Mobile app","Agile Scrum","QR tickets"]},
- {t:"CareerBridge",w:"Online job portal, employer module",p:"Employer dashboards, profiles, job posting, application review, messaging and live status updates over AJAX, secured with prepared statements and role-based access control.",s:["PHP","MySQL","JavaScript","AJAX"]},
+ {t:"CareerBridge",w:"Online job portal, 4-person team project",g:"https://github.com/Sanuar-rakib50982/job-portal",p:"I built the employer module: dashboards, profiles, job posting, application review, messaging and live status updates over AJAX, secured with prepared statements and role-based access control.",s:["PHP","MySQL","JavaScript","AJAX"]},
  {t:"Criminal Face Detection System",w:"Database management project",p:"Schema and ER design for criminal records, facial images and facial features, normalised, with joins, subqueries, views and aggregates, and connected to a Java app over JDBC.",s:["Java","JDBC","SQL","Database design"]}
 ];
-document.getElementById('more').innerHTML=more.map(p=>`<article class="proj"><h3>${p.t}</h3><div class="what">${p.w}</div><p>${p.p}</p><ul class="stack">${p.s.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+document.getElementById('more').innerHTML=more.map(p=>`<article class="proj"><h3>${p.t}</h3><div class="what">${p.w}</div><p>${p.p}</p><ul class="stack">${p.s.map(x=>`<li>${x}</li>`).join('')}</ul>${p.g?`<a class="sm gh" href="${p.g}">View on GitHub</a>`:''}</article>`).join('');
 
 const skills=[
  ["AI and machine learning",["Machine learning","Deep learning","Computer vision","Image processing","Transfer learning","Explainable AI","Model evaluation"]],
